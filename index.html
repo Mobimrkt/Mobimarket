@@ -561,12 +561,12 @@
                     <p id="empty-state-desc" class="text-slate-600 hc-text-muted max-w-md mx-auto text-sm sm:text-base">
                         Sé el primero en publicar un equipo de movilidad o ortopedia para vender o alquilar en tu zona, o revisa los filtros activos.
                     </p>
-                    <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-                        <button type="button" onclick="openPublishModal()" class="hc-btn-primary px-6 py-3 rounded-xl bg-emerald-600 text-white font-bold hover:bg-emerald-700 transition cursor-pointer min-h-[48px]">
-                            + Publicar primer anuncio
-                        </button>
-                        <button type="button" onclick="resetFilters(event)" class="hc-btn-secondary px-5 py-3 rounded-xl bg-white text-slate-800 border-2 border-slate-300 font-bold hover:bg-slate-100 transition cursor-pointer min-h-[48px]">
-                            Limpiar filtros
+                        <button type="button" onclick="document.getElementById('product-modal').classList.add('hidden'); closeProductModal();" aria-label="Cerrar ventana de detalle"
+                            class="relative z-30 px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-xs sm:text-sm transition cursor-pointer min-h-[44px] flex items-center justify-center gap-1.5 shadow-sm">
+                            <svg class="w-5 h-5 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M18 6 6 18M6 6l12 12"/>
+                            </svg>
+                            <span>Cerrar</span>
                         </button>
                     </div>
                 </div>
@@ -781,6 +781,11 @@
                         </div>
 
                         <div id="chat-history" class="hidden space-y-2 max-h-36 overflow-y-auto p-2.5 rounded-xl bg-slate-100 text-xs"></div>
+
+                        <button type="button" onclick="document.getElementById('product-modal').classList.add('hidden'); closeProductModal();"
+                            class="w-full py-3 rounded-xl border-2 border-slate-300 bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold text-sm transition cursor-pointer min-h-[46px]">
+                            ✕ Cerrar ventana y volver al catálogo
+                        </button>
                     </div>
 
                 </div>
@@ -800,10 +805,10 @@
                         <h2 id="publish-title" class="text-lg sm:text-xl font-extrabold">Publicar producto en MobiMarket</h2>
                         <p class="text-xs text-slate-300">Sube tu foto y marca tu zona aproximada (nunca tu calle exacta)</p>
                     </div>
-                    <button type="button" onclick="closePublishModal()" aria-label="Cerrar formulario de publicación"
-                        class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs sm:text-sm transition cursor-pointer min-h-[44px] flex items-center justify-center gap-1">
+                    <button type="button" onclick="document.getElementById('publish-modal').classList.add('hidden'); closePublishModal();" aria-label="Cerrar formulario de publicación"
+                        class="relative z-30 px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-xs sm:text-sm transition cursor-pointer min-h-[44px] flex items-center justify-center gap-1">
                         <svg class="w-5 h-5 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
-                        <span class="hidden sm:inline">Cerrar</span>
+                        <span>Cerrar</span>
                     </button>
                 </div>
 
@@ -1867,9 +1872,13 @@
         }
 
         function closeProductModal() {
-            stopSpeaking();
-            document.getElementById('product-modal').classList.add('hidden');
+            const modal = document.getElementById('product-modal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.style.display = 'none';
+            }
             activeProduct = null;
+            try { stopSpeaking(); } catch (e) {}
         }
 
         function openBookingContactForm() {
@@ -2086,7 +2095,17 @@
         function openPublishModal() {
             sellerPickedCoords = null;
             document.getElementById('seller-gps-status').textContent = 'Por seguridad, solo mostraremos un círculo aproximado de 600 m en el mapa.';
-            document.getElementById('publish-modal').classList.remove('hidden');
+            const modal = document.getElementById('publish-modal');
+            modal.style.display = '';
+            modal.classList.remove('hidden');
+        }
+
+        function closePublishModal() {
+            const modal = document.getElementById('publish-modal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.style.display = 'none';
+            }
         }
 
         function closePublishModal() {
