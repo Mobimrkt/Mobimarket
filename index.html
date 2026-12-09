@@ -922,9 +922,22 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <div>
                             <label id="pub-price-label" for="pub-price" class="block text-xs font-extrabold text-navy-900 uppercase mb-1">Importe neto que deseas recibir (€) *</label>
-                            <input type="number" id="pub-price" required min="5" max="9999" placeholder="95"
+                            <input type="number" id="pub-price" required min="5" max="9999" placeholder="95" oninput="updatePubPricePreview()"
                                 class="w-full p-2.5 rounded-xl border-2 border-slate-300 font-bold text-sm min-h-[46px]">
                         </div>
+                        <div>
+                            <label for="pub-weight-type" class="block text-xs font-extrabold text-navy-900 uppercase mb-1">Tipo de envío *</label>
+                            <select id="pub-weight-type" class="w-full p-2.5 rounded-xl border-2 border-slate-300 font-medium text-sm min-h-[46px]">
+                                <option value="light">Ligero (&lt;30 kg, paquetería 15€)</option>
+                                <option value="heavy">Voluminoso (&gt;30 kg, montaje 45€)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="pub-price-preview-box" class="hidden p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-950 flex flex-wrap items-center justify-between gap-2">
+                        <span>💰 Tú recibes limpios: <strong id="pub-net-preview">0 €</strong></span>
+                        <span>🏷️ Precio público al comprador: <strong id="pub-buyer-preview" class="text-emerald-800">0 €</strong> (incl. Pago Protegido)</span>
+                    </div>
                         <div>
                             <label for="pub-weight-type" class="block text-xs font-extrabold text-navy-900 uppercase mb-1">Tipo de envío *</label>
                             <select id="pub-weight-type" class="w-full p-2.5 rounded-xl border-2 border-slate-300 font-medium text-sm min-h-[46px]">
@@ -2115,6 +2128,23 @@
         function updatePubPriceLabel() {
             const mode = document.getElementById('pub-mode').value;
             document.getElementById('pub-price-label').textContent = mode === 'alquiler' ? 'Alquiler neto que deseas recibir (€/día) *' : 'Importe neto que deseas recibir (€) *';
+            updatePubPricePreview();
+        }
+
+        function updatePubPricePreview() {
+            const rawVal = parseFloat(document.getElementById('pub-price').value);
+            const box = document.getElementById('pub-price-preview-box');
+            if (!box) return;
+            if (!rawVal || rawVal <= 0) {
+                box.classList.add('hidden');
+                return;
+            }
+            const mode = document.getElementById('pub-mode').value;
+            const pricing = getBuyerDisplayPrice({ price: rawVal, mode });
+            const suffix = mode === 'alquiler' ? ' €/día' : ' €';
+            document.getElementById('pub-net-preview').textContent = `${pricing.basePrice}${suffix}`;
+            document.getElementById('pub-buyer-preview').textContent = `${pricing.finalPrice}${suffix}`;
+            box.classList.remove('hidden');
         }
 
         async function handlePublishSubmit(e) {
