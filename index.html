@@ -938,7 +938,9 @@
 
         let supabaseClient = null;
         if (USE_SUPABASE && window.supabase) {
-            supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+            supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+                auth: { persistSession: false, autoRefreshToken: false }
+            });
         }
 
         const categorySVGs = {
@@ -1099,7 +1101,7 @@
                         statusDot.className = 'inline-block w-2 h-2 rounded-full bg-amber-400 shrink-0';
                     }
                     if (statusText) {
-                        statusText.textContent = 'Modo local • Revisa tu red o tabla Supabase';
+                        statusText.textContent = 'Modo local • Error Supabase: ' + (e.message || 'revisa tabla productos');
                     }
                 }
             }
