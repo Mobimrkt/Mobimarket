@@ -942,7 +942,102 @@
         }
 
         const categorySVGs = {
-// ... existing code ... -->
+            "Sillas de ruedas": `
+                <svg viewBox="0 0 200 140" class="w-40 h-28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="15" width="160" height="110" rx="16" fill="#ECFDF5"/>
+                    <path d="M72 34V82H124L138 112H150" stroke="#0F172A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M62 34H82" stroke="#059669" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M72 62H114" stroke="#059669" stroke-width="5" stroke-linecap="round"/>
+                    <circle cx="76" cy="92" r="26" fill="#FFFFFF" stroke="#0F172A" stroke-width="6"/>
+                    <circle cx="76" cy="92" r="15" stroke="#059669" stroke-width="2.5" stroke-dasharray="4 4"/>
+                    <circle cx="136" cy="108" r="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="5"/>
+                </svg>`,
+            "Bicicletas y Handbikes": `
+                <svg viewBox="0 0 200 140" class="w-40 h-28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="15" width="160" height="110" rx="16" fill="#ECFDF5"/>
+                    <circle cx="58" cy="96" r="22" fill="#FFFFFF" stroke="#0F172A" stroke-width="5"/>
+                    <circle cx="144" cy="96" r="22" fill="#FFFFFF" stroke="#0F172A" stroke-width="5"/>
+                    <path d="M58 96L92 64H126L144 96" stroke="#059669" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M92 64L84 44H74" stroke="#0F172A" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M126 64L134 42H144" stroke="#059669" stroke-width="5" stroke-linecap="round"/>
+                    <circle cx="134" cy="42" r="5" fill="#0F172A"/>
+                </svg>`,
+            "Muletas y Andadores": `
+                <svg viewBox="0 0 200 140" class="w-40 h-28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="15" width="160" height="110" rx="16" fill="#F0FDFA"/>
+                    <path d="M64 34C64 28 76 28 76 34V48L84 112" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M66 56H82" stroke="#059669" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M114 42V106M146 54V106M110 72H148" stroke="#0F172A" stroke-width="5" stroke-linecap="round"/>
+                    <rect x="114" y="64" width="32" height="10" rx="4" fill="#059669"/>
+                    <circle cx="114" cy="108" r="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+                    <circle cx="146" cy="108" r="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+                </svg>`,
+            "Camas articuladas": `
+                <svg viewBox="0 0 200 140" class="w-40 h-28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="15" width="160" height="110" rx="16" fill="#EFF6FF"/>
+                    <path d="M36 52V108M164 64V108" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M36 86H164" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M42 78L78 56L116 74H158" stroke="#059669" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="44" cy="112" r="5" fill="#0F172A"/><circle cx="156" cy="112" r="5" fill="#0F172A"/>
+                </svg>`,
+            "Baño y Ducha Adaptada": `
+                <svg viewBox="0 0 200 140" class="w-40 h-28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="15" width="160" height="110" rx="16" fill="#ECFEFF"/>
+                    <path d="M68 42V74H132" stroke="#0F172A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="64" y="68" width="72" height="12" rx="6" fill="#059669"/>
+                    <path d="M74 80L66 112M126 80L134 112" stroke="#0F172A" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M144 30C152 30 156 36 156 44" stroke="#0284C7" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="156" cy="54" r="2.5" fill="#0284C7"/><circle cx="148" cy="60" r="2.5" fill="#0284C7"/>
+                </svg>`,
+            "Cojines Antiescaras y Descanso": `
+                <svg viewBox="0 0 200 140" class="w-40 h-28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="15" width="160" height="110" rx="16" fill="#F5F3FF"/>
+                    <rect x="46" y="62" width="108" height="34" rx="12" fill="#059669" fill-opacity="0.2" stroke="#0F172A" stroke-width="5"/>
+                    <path d="M68 62V96M90 62V96M112 62V96M134 62V96" stroke="#059669" stroke-width="4"/>
+                    <path d="M46 79H154" stroke="#059669" stroke-width="4"/>
+                </svg>`,
+            "Scooters eléctricos": `
+                <svg viewBox="0 0 200 140" class="w-40 h-28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="15" width="160" height="110" rx="16" fill="#F0FDF4"/>
+                    <path d="M56 50V76H82V96H136L124 44H112" stroke="#0F172A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="46" y="42" width="24" height="10" rx="5" fill="#059669"/>
+                    <circle cx="62" cy="102" r="14" fill="#FFFFFF" stroke="#0F172A" stroke-width="6"/>
+                    <circle cx="138" cy="102" r="14" fill="#FFFFFF" stroke="#0F172A" stroke-width="6"/>
+                </svg>`,
+            "Grúas y transferencias": `
+                <svg viewBox="0 0 200 140" class="w-40 h-28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="15" width="160" height="110" rx="16" fill="#F8FAFC"/>
+                    <path d="M54 106H146" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M68 106V44L134 34" stroke="#0F172A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M68 74L104 40" stroke="#059669" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M134 34V54M120 54H148" stroke="#059669" stroke-width="4" stroke-linecap="round"/>
+                </svg>`,
+            "Rampas y hogar": `
+                <svg viewBox="0 0 200 140" class="w-40 h-28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="15" width="160" height="110" rx="16" fill="#FEFCE8"/>
+                    <path d="M132 62H164V104H40L132 62Z" fill="#10B981" fill-opacity="0.2" stroke="#0F172A" stroke-width="5" stroke-linejoin="round"/>
+                    <path d="M64 93L116 69" stroke="#059669" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 6"/>
+                </svg>`
+        };
+
+        const defaultProducts = [];
+
+        let products = [];
+        let uploadedPhotoDataUrl = null;
+        let currentMode = 'all';
+        let currentSituation = 'all';
+        let currentView = 'grid';
+        let activeProduct = null;
+        let buyerCoords = null;
+        let sellerPickedCoords = null;
+        let leafletMap = null;
+        let leafletLayerGroup = null;
+
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadAllProducts();
+            applyFilters();
+        });
+
         async function loadAllProducts() {
             const statusDot = document.getElementById('cloud-status-dot');
             const statusText = document.getElementById('cloud-status-text');
@@ -1004,7 +1099,7 @@
                         statusDot.className = 'inline-block w-2 h-2 rounded-full bg-amber-400 shrink-0';
                     }
                     if (statusText) {
-                        statusText.textContent = 'Modo sin conexión • Revisa tu red o tabla Supabase';
+                        statusText.textContent = 'Modo local • Revisa tu red o tabla Supabase';
                     }
                 }
             }
@@ -1018,7 +1113,804 @@
         }
 
         async function geocodeZone(city, cp) {
-// ... existing code ... -->
+            const query = encodeURIComponent(`${cp || ''} ${city}, España`.trim());
+            try {
+                const res = await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&q=${query}`);
+                const data = await res.json();
+                if (data && data.length > 0) {
+                    const jitterLat = (Math.random() - 0.5) * 0.004;
+                    const jitterLng = (Math.random() - 0.5) * 0.004;
+                    return {
+                        lat: parseFloat(data[0].lat) + jitterLat,
+                        lng: parseFloat(data[0].lon) + jitterLng
+                    };
+                }
+            } catch (err) {
+                console.warn('Fallo en geocodificación:', err);
+            }
+            return { lat: 40.4168, lng: -3.7038 };
+        }
+
+        function calcDistanceKm(lat1, lon1, lat2, lon2) {
+            const R = 6371;
+            const dLat = (lat2 - lat1) * Math.PI / 180;
+            const dLon = (lon2 - lon1) * Math.PI / 180;
+            const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+                      Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+                      Math.sin(dLon / 2) * Math.sin(dLon / 2);
+            const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+            return Math.round(R * c * 10) / 10;
+        }
+
+        function locateBuyer() {
+            const btn = document.getElementById('locate-buyer-btn');
+            if (!('geolocation' in navigator)) {
+                showToast('Tu navegador no permite geolocalización');
+                return;
+            }
+            if (btn) btn.innerHTML = '<span>⏳ Localizando...</span>';
+            navigator.geolocation.getCurrentPosition(
+                (pos) => {
+                    buyerCoords = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+                    if (btn) btn.innerHTML = '<span>✅ Cerca de mí activo</span>';
+                    document.getElementById('sort-select').value = 'distance';
+                    applyFilters();
+                    showToast('Ubicación activada: ordenando por distancia real');
+                },
+                () => {
+                    if (btn) btn.innerHTML = '<span>📍 Distancia a mí</span>';
+                    showToast('No se pudo obtener ubicación (permiso denegado)');
+                },
+                { enableHighAccuracy: false, timeout: 8000 }
+            );
+        }
+
+        function useSellerGPS() {
+            const statusEl = document.getElementById('seller-gps-status');
+            if (!('geolocation' in navigator)) {
+                showToast('Tu navegador no soporta GPS');
+                return;
+            }
+            statusEl.textContent = '⏳ Detectando zona aproximada...';
+            navigator.geolocation.getCurrentPosition(
+                async (pos) => {
+                    const jitterLat = (Math.random() - 0.5) * 0.004;
+                    const jitterLng = (Math.random() - 0.5) * 0.004;
+                    sellerPickedCoords = {
+                        lat: pos.coords.latitude + jitterLat,
+                        lng: pos.coords.longitude + jitterLng
+                    };
+                    try {
+                        const res = await fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${pos.coords.latitude}&lon=${pos.coords.longitude}`);
+                        const geo = await res.json();
+                        const addr = geo.address || {};
+                        const city = addr.city || addr.town || addr.village || addr.municipality || '';
+                        const postcode = addr.postcode || '';
+                        if (city) document.getElementById('pub-city').value = city;
+                        if (postcode) document.getElementById('pub-cp').value = postcode;
+                    } catch (e) {}
+                    statusEl.textContent = '✅ Zona aproximada capturada (con margen de privacidad de 600 m).';
+                    showToast('Zona detectada correctamente');
+                },
+                () => {
+                    statusEl.textContent = 'No se pudo usar GPS. Escribe tu ciudad y código postal arriba.';
+                },
+                { enableHighAccuracy: false, timeout: 8000 }
+            );
+        }
+
+        function setFontSize(size, btn) {
+            const html = document.documentElement;
+            html.classList.remove('font-large', 'font-xlarge');
+            if (size === 'large') html.classList.add('font-large');
+            if (size === 'xlarge') html.classList.add('font-xlarge');
+
+            document.querySelectorAll('.font-btn').forEach(b => {
+                b.classList.remove('bg-emerald-600', 'text-white');
+                b.classList.add('text-slate-300');
+            });
+            if (btn) {
+                btn.classList.remove('text-slate-300');
+                btn.classList.add('bg-emerald-600', 'text-white');
+            }
+        }
+
+        function toggleHighContrast() {
+            const html = document.documentElement;
+            const btn = document.getElementById('a11y-toggle');
+            const label = document.getElementById('a11y-label');
+            const isActive = html.classList.toggle('high-contrast');
+            btn.setAttribute('aria-pressed', isActive);
+            label.textContent = isActive ? 'Contraste: Alto' : 'Contraste';
+            showToast(isActive ? 'Modo Alto Contraste activado' : 'Contraste estándar');
+        }
+
+        function toggleCompatPanel() {
+            const body = document.getElementById('compat-panel-body');
+            const btn = document.getElementById('compat-accordion-btn');
+            const txt = document.getElementById('compat-toggle-text');
+            const isHidden = body.classList.toggle('hidden');
+            btn.setAttribute('aria-expanded', !isHidden);
+            txt.textContent = isHidden ? 'Ajustar ▾' : 'Ocultar ▴';
+        }
+
+        function updateMeasureBadges() {
+            const w = document.getElementById('user-door-width').value;
+            const kg = document.getElementById('user-weight').value;
+            document.getElementById('door-width-val').textContent = `${w} cm`;
+            document.getElementById('user-weight-val').textContent = `${kg} kg`;
+            document.getElementById('door-summary-badge').textContent = `${w} cm`;
+            document.getElementById('weight-summary-badge').textContent = `${kg} kg`;
+        }
+
+        function toggleMobileFilters(open) {
+            const sidebar = document.getElementById('filters-sidebar');
+            const backdrop = document.getElementById('filters-backdrop');
+            if (open) {
+                sidebar.classList.remove('hidden');
+                if (backdrop) backdrop.classList.remove('hidden');
+            } else {
+                sidebar.classList.add('hidden');
+                if (backdrop) backdrop.classList.add('hidden');
+            }
+        }
+
+        function selectCategoryChip(category, btn) {
+            document.getElementById('selected-category-input').value = category;
+            document.querySelectorAll('.cat-chip').forEach(chip => {
+                chip.classList.remove('border-emerald-600', 'bg-emerald-50/80', 'text-emerald-950', 'font-extrabold', 'shadow-2xs');
+                chip.classList.add('border-slate-200/80', 'bg-slate-50/50', 'text-slate-800', 'font-bold');
+            });
+            if (btn) {
+                btn.classList.remove('border-slate-200/80', 'bg-slate-50/50', 'text-slate-800', 'font-bold');
+                btn.classList.add('border-emerald-600', 'bg-emerald-50/80', 'text-emerald-950', 'font-extrabold', 'shadow-2xs');
+            }
+
+            const subBox = document.getElementById('subcategory-bikes-box');
+            if (category === 'Bicicletas y Handbikes') {
+                subBox.classList.remove('hidden');
+            } else {
+                subBox.classList.add('hidden');
+                document.getElementById('subcategory-bikes-select').value = 'all';
+            }
+            applyFilters();
+        }
+
+        function setQuickPrice(amount) {
+            const slider = document.getElementById('price-range');
+            slider.value = amount;
+            updatePriceLabel();
+            applyFilters();
+        }
+
+        function togglePubBikeSubcat() {
+            const cat = document.getElementById('pub-category').value;
+            const box = document.getElementById('pub-bike-subcat-box');
+            if (cat === 'Bicicletas y Handbikes') {
+                box.classList.remove('hidden');
+            } else {
+                box.classList.add('hidden');
+            }
+        }
+
+        function handlePhotoUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    const maxDim = 640;
+                    let w = img.width;
+                    let h = img.height;
+                    if (w > h && w > maxDim) {
+                        h = Math.round((h * maxDim) / w);
+                        w = maxDim;
+                    } else if (h > maxDim) {
+                        w = Math.round((w * maxDim) / h);
+                        h = maxDim;
+                    }
+                    canvas.width = w;
+                    canvas.height = h;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, w, h);
+                    uploadedPhotoDataUrl = canvas.toDataURL('image/jpeg', 0.78);
+
+                    document.getElementById('pub-photo-preview').src = uploadedPhotoDataUrl;
+                    document.getElementById('pub-photo-preview-box').classList.remove('hidden');
+                    showToast('Foto cargada y optimizada');
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function clearUploadedPhoto() {
+            uploadedPhotoDataUrl = null;
+            document.getElementById('pub-photo-input').value = '';
+            document.getElementById('pub-photo-preview-box').classList.add('hidden');
+        }
+
+        function setMode(mode, clickedBtn) {
+            currentMode = mode;
+            document.querySelectorAll('.mode-tab').forEach(tab => {
+                tab.setAttribute('aria-selected', 'false');
+                tab.classList.remove('bg-navy-900', 'text-white', 'font-bold');
+                tab.classList.add('text-slate-700', 'font-semibold');
+            });
+            if (clickedBtn) {
+                clickedBtn.setAttribute('aria-selected', 'true');
+                clickedBtn.classList.remove('text-slate-700', 'font-semibold');
+                clickedBtn.classList.add('bg-navy-900', 'text-white', 'font-bold');
+            }
+            applyFilters();
+        }
+
+        function setSituation(sit, clickedBtn) {
+            currentSituation = sit;
+            document.querySelectorAll('.sit-btn').forEach(btn => {
+                btn.classList.remove('bg-navy-900', 'text-white', 'border-navy-900', 'font-bold');
+                btn.classList.add('bg-white', 'text-slate-800', 'border-slate-200', 'font-semibold');
+            });
+            if (clickedBtn) {
+                clickedBtn.classList.remove('bg-white', 'text-slate-800', 'border-slate-200', 'font-semibold');
+                clickedBtn.classList.add('bg-navy-900', 'text-white', 'border-navy-900', 'font-bold');
+            }
+            applyFilters();
+        }
+
+        function switchView(view) {
+            currentView = view;
+            const gridEl = document.getElementById('products-grid');
+            const mapEl = document.getElementById('map-view-container');
+            const gridBtn = document.getElementById('view-grid-btn');
+            const mapBtn = document.getElementById('view-map-btn');
+
+            if (view === 'map') {
+                gridEl.classList.add('hidden');
+                mapEl.classList.remove('hidden');
+                mapBtn.classList.add('bg-navy-900', 'text-white');
+                mapBtn.classList.remove('text-slate-700');
+                mapBtn.setAttribute('aria-pressed', 'true');
+                gridBtn.classList.remove('bg-navy-900', 'text-white');
+                gridBtn.classList.add('text-slate-700');
+                gridBtn.setAttribute('aria-pressed', 'false');
+                setTimeout(() => {
+                    initRealLeafletMap();
+                    if (leafletMap) leafletMap.invalidateSize();
+                }, 80);
+            } else {
+                mapEl.classList.add('hidden');
+                gridEl.classList.remove('hidden');
+                gridBtn.classList.add('bg-navy-900', 'text-white');
+                gridBtn.classList.remove('text-slate-700');
+                gridBtn.setAttribute('aria-pressed', 'true');
+                mapBtn.classList.remove('bg-navy-900', 'text-white');
+                mapBtn.classList.add('text-slate-700');
+                mapBtn.setAttribute('aria-pressed', 'false');
+            }
+            applyFilters();
+        }
+
+        function initRealLeafletMap() {
+            if (leafletMap || !window.L) return;
+            leafletMap = L.map('real-leaflet-map').setView([40.4168, -3.7038], 6);
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                maxZoom: 18,
+                attribution: '&copy; OpenStreetMap'
+            }).addTo(leafletMap);
+            leafletLayerGroup = L.layerGroup().addTo(leafletMap);
+        }
+
+        function updatePriceLabel() {
+            const val = document.getElementById('price-range').value;
+            document.getElementById('price-value').textContent = val >= 2000 ? '2.000 €+' : `${val} €`;
+        }
+
+        function checkCompatibility(item) {
+            const doorWidth = parseInt(document.getElementById('user-door-width').value, 10);
+            const userWeight = parseInt(document.getElementById('user-weight').value, 10);
+            const fitsDoor = item.widthCm <= doorWidth;
+            const fitsWeight = item.maxKg >= userWeight;
+
+            if (fitsDoor && fitsWeight) {
+                return {
+                    ok: true,
+                    label: `✓ Compatible (ancho ${item.widthCm} cm ≤ ${doorWidth} cm)`,
+                    detail: `Cabe por tu puerta de ${doorWidth} cm y soporta hasta ${item.maxKg} kg (tu peso: ${userWeight} kg).`
+                };
+            } else if (!fitsDoor) {
+                return {
+                    ok: false,
+                    label: `⚠️ Ancho ${item.widthCm} cm > tu puerta (${doorWidth} cm)`,
+                    detail: `Atención: este equipo mide ${item.widthCm} cm de ancho y supera tu puerta más estrecha de ${doorWidth} cm.`
+                };
+            } else {
+                return {
+                    ok: false,
+                    label: `⚠️ Carga máx. ${item.maxKg} kg < tu peso (${userWeight} kg)`,
+                    detail: `Atención: la carga máxima recomendada es de ${item.maxKg} kg y has indicado ${userWeight} kg.`
+                };
+            }
+        }
+
+        function applyFilters() {
+            const searchText = document.getElementById('search-input').value.toLowerCase().trim();
+            const selectedCategory = document.getElementById('selected-category-input').value;
+            const selectedSubcat = document.getElementById('subcategory-bikes-select').value;
+            const cityQuery = document.getElementById('city-filter-input').value.toLowerCase().trim();
+            const maxPrice = parseInt(document.getElementById('price-range').value, 10);
+            const verifiedOnly = document.getElementById('verified-only').checked;
+            const pickupTodayOnly = document.getElementById('pickup-today-only').checked;
+            const sortBy = document.getElementById('sort-select').value;
+
+            let enriched = products.map(item => {
+                let dist = null;
+                if (buyerCoords && item.lat && item.lng) {
+                    dist = calcDistanceKm(buyerCoords.lat, buyerCoords.lng, item.lat, item.lng);
+                }
+                return { ...item, computedDist: dist };
+            });
+
+            let filtered = enriched.filter(item => {
+                const matchMode = currentMode === 'all' || item.mode === currentMode;
+                const matchSituation = currentSituation === 'all' || item.situation === currentSituation;
+                const matchCategory = selectedCategory === 'all' || item.category === selectedCategory;
+                const matchSubcat = selectedCategory !== 'Bicicletas y Handbikes' || selectedSubcat === 'all' || item.subcategory === selectedSubcat;
+                const matchCity = !cityQuery ||
+                    item.city.toLowerCase().includes(cityQuery) ||
+                    (item.postalCode && item.postalCode.toLowerCase().includes(cityQuery));
+                const matchPrice = maxPrice >= 2000 || item.price <= maxPrice;
+                const matchVerified = !verifiedOnly || item.verified;
+                const matchPickup = !pickupTodayOnly || item.pickupToday;
+
+                const specsString = Object.values(item.specs || {}).join(' ').toLowerCase();
+                const matchSearch = !searchText ||
+                    item.title.toLowerCase().includes(searchText) ||
+                    item.city.toLowerCase().includes(searchText) ||
+                    (item.postalCode && item.postalCode.toLowerCase().includes(searchText)) ||
+                    item.category.toLowerCase().includes(searchText) ||
+                    (item.subcategory && item.subcategory.toLowerCase().includes(searchText)) ||
+                    specsString.includes(searchText);
+
+                return matchMode && matchSituation && matchCategory && matchSubcat && matchCity && matchPrice && matchVerified && matchPickup && matchSearch;
+            });
+
+            if (sortBy === 'price-asc') {
+                filtered.sort((a, b) => a.price - b.price);
+            } else if (sortBy === 'price-desc') {
+                filtered.sort((a, b) => b.price - a.price);
+            } else if (sortBy === 'distance') {
+                filtered.sort((a, b) => (a.computedDist ?? 9999) - (b.computedDist ?? 9999));
+            } else {
+                filtered.sort((a, b) => {
+                    const cA = checkCompatibility(a).ok ? 1 : 0;
+                    const cB = checkCompatibility(b).ok ? 1 : 0;
+                    return cB - cA;
+                });
+            }
+
+            renderProducts(filtered);
+            renderRealMapView(filtered);
+        }
+
+        function resetFilters(e) {
+            if (e) e.preventDefault();
+            document.getElementById('search-input').value = '';
+            selectCategoryChip('all', document.querySelector('.cat-chip[data-cat="all"]'));
+            document.getElementById('city-filter-input').value = '';
+            document.getElementById('price-range').value = 2000;
+            document.getElementById('verified-only').checked = false;
+            document.getElementById('pickup-today-only').checked = false;
+            document.getElementById('sort-select').value = 'featured';
+            updatePriceLabel();
+            setSituation('all', document.querySelector('[data-situation="all"]'));
+            setMode('all', document.querySelector('[data-mode="all"]'));
+        }
+
+        function getVisualMedia(item, isModal = false) {
+            if (item.imageUrl) {
+                return `<img src="${item.imageUrl}" alt="${item.title}" class="${isModal ? 'w-full h-full object-contain rounded-xl' : 'w-44 h-28 object-cover rounded-xl shadow-sm border border-slate-200'}">`;
+            }
+            return categorySVGs[item.category] || categorySVGs["Sillas de ruedas"];
+        }
+
+        function renderProducts(list) {
+            const grid = document.getElementById('products-grid');
+            const empty = document.getElementById('empty-state');
+            const summary = document.getElementById('results-summary');
+            const compatActive = document.getElementById('compat-active').checked;
+
+            summary.textContent = `${list.length} ${list.length === 1 ? 'equipo disponible' : 'equipos disponibles'}`;
+
+            if (list.length === 0) {
+                grid.innerHTML = '';
+                document.getElementById('map-view-container').classList.add('hidden');
+                empty.classList.remove('hidden');
+                return;
+            }
+
+            empty.classList.add('hidden');
+            if (currentView === 'map') {
+                grid.classList.add('hidden');
+                document.getElementById('map-view-container').classList.remove('hidden');
+            } else {
+                grid.classList.remove('hidden');
+                document.getElementById('map-view-container').classList.add('hidden');
+            }
+
+            grid.innerHTML = list.map(item => {
+                const isRental = item.mode === 'alquiler';
+                const priceFormatted = isRental ? `${item.price} €<span class="text-sm font-semibold text-slate-600 hc-text-muted">/día</span>` : `${item.price} €`;
+                const modeBadge = isRental 
+                    ? `<span class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-amber-100 text-amber-950 border border-amber-300">Alquiler</span>`
+                    : `<span class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-950 border border-emerald-300">Venta</span>`;
+
+                const compat = checkCompatibility(item);
+                const compatBadge = compatActive ? `
+                    <div class="px-3 py-1.5 rounded-xl text-xs font-extrabold border ${compat.ok ? 'bg-emerald-50 text-emerald-900 border-emerald-300' : 'bg-rose-50 text-rose-900 border-rose-300'}">
+                        ${compat.label}
+                    </div>` : '';
+
+                const distLabel = item.computedDist !== null ? ` (${item.computedDist} km)` : '';
+                const shippingTag = item.isHeavy
+                    ? `<span class="text-[11px] font-bold text-slate-600 hc-text-muted">🚛 Transporte técnico disp.</span>`
+                    : `<span class="text-[11px] font-bold text-slate-600 hc-text-muted">📦 Envío paquetería disp.</span>`;
+
+                return `
+                <article class="hc-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:border-emerald-500 transition-all flex flex-col justify-between overflow-hidden group">
+                    <div>
+                        <div class="relative bg-slate-100 hc-bg-muted p-4 flex items-center justify-center border-b border-slate-200">
+                            <div class="absolute top-3 left-3 flex flex-wrap gap-1.5 z-10">
+                                ${modeBadge}
+                                ${item.pickupToday ? `<span class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-navy-900 text-amber-300">⚡ Hoy</span>` : ''}
+                            </div>
+                            ${item.verified ? `
+                            <span class="absolute top-3 right-3 z-10 inline-flex items-center gap-1 px-2 py-1 rounded-full text-[11px] font-bold bg-white text-emerald-800 border border-emerald-300 shadow-sm">
+                                🧼 Higienizado
+                            </span>` : ''}
+                            <div class="mt-6 transform group-hover:scale-105 transition duration-200">
+                                ${getVisualMedia(item, false)}
+                            </div>
+                        </div>
+
+                        <div class="p-5 space-y-2.5">
+                            <div class="flex items-center justify-between text-xs font-semibold text-slate-500 hc-text-muted">
+                                <span class="truncate max-w-[55%]">${item.subcategory || item.category}</span>
+                                <span class="text-navy-900 font-bold shrink-0">📍 ${item.city}${distLabel}</span>
+                            </div>
+
+                            <h3 class="text-base sm:text-lg font-extrabold text-navy-900 leading-snug line-clamp-2">
+                                ${item.title}
+                            </h3>
+
+                            <div class="flex items-baseline justify-between">
+                                <div class="text-2xl font-extrabold text-emerald-700">${priceFormatted}</div>
+                                ${shippingTag}
+                            </div>
+
+                            ${compatBadge}
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-2 flex items-center justify-between gap-2 border-t border-slate-100">
+                        <span class="text-xs font-bold text-slate-600 hc-text-muted truncate">${item.condition}</span>
+                        <button type="button" onclick="openProductModal(${item.id})"
+                            class="hc-btn-primary px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold transition shrink-0 cursor-pointer min-h-[44px]">
+                            Ver ficha y medidas
+                        </button>
+                    </div>
+                </article>
+                `;
+            }).join('');
+        }
+
+        function renderRealMapView(list) {
+            const sidebarList = document.getElementById('map-sidebar-list');
+            if (!sidebarList) return;
+
+            sidebarList.innerHTML = list.map(item => {
+                const distStr = item.computedDist !== null ? ` • a ${item.computedDist} km` : '';
+                return `
+                <div class="p-4 hover:bg-slate-50 transition flex items-start justify-between gap-3">
+                    <div class="space-y-1">
+                        <span class="text-[11px] font-extrabold text-emerald-700 uppercase">📍 ${item.postalCode}${distStr}</span>
+                        <h4 class="text-sm font-extrabold text-navy-900 leading-snug">${item.title}</h4>
+                        <p class="text-xs font-bold text-slate-600">
+                            ${item.mode === 'alquiler' ? `${item.price} €/día (Alquiler)` : `${item.price} € (Venta)`} • Ancho ${item.widthCm} cm
+                        </p>
+                    </div>
+                    <button type="button" onclick="openProductModal(${item.id})"
+                        class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-emerald-700 text-white text-xs font-bold shrink-0 cursor-pointer min-h-[42px]">
+                        Abrir
+                    </button>
+                </div>`;
+            }).join('');
+
+            if (currentView !== 'map') return;
+            initRealLeafletMap();
+            if (!leafletMap || !leafletLayerGroup) return;
+
+            leafletLayerGroup.clearLayers();
+            const bounds = [];
+
+            if (buyerCoords) {
+                const buyerMarker = L.circleMarker([buyerCoords.lat, buyerCoords.lng], {
+                    radius: 8,
+                    fillColor: '#2563EB',
+                    color: '#FFFFFF',
+                    weight: 3,
+                    fillOpacity: 1
+                }).bindPopup('<strong>Tu ubicación actual</strong>');
+                leafletLayerGroup.addLayer(buyerMarker);
+                bounds.push([buyerCoords.lat, buyerCoords.lng]);
+            }
+
+            list.forEach(item => {
+                if (!item.lat || !item.lng) return;
+                const priceTag = item.mode === 'alquiler' ? `${item.price}€/d` : `${item.price}€`;
+
+                const privacyCircle = L.circle([item.lat, item.lng], {
+                    color: '#059669',
+                    fillColor: '#10B981',
+                    fillOpacity: 0.18,
+                    weight: 2,
+                    radius: 600
+                });
+
+                const zonePin = L.marker([item.lat, item.lng]).bindPopup(`
+                    <div style="min-width:170px;font-family:Inter,sans-serif;">
+                        <span style="font-size:11px;font-weight:800;color:#059669;">ZONA APROXIMADA (600 m)</span><br>
+                        <strong style="font-size:13px;color:#0F172A;">${item.title}</strong><br>
+                        <span style="font-size:13px;font-weight:800;color:#047857;">${priceTag}</span> • ${item.city}<br>
+                        <button onclick="openProductModal(${item.id})" style="margin-top:6px;width:100%;padding:6px;border-radius:8px;background:#0F172A;color:#fff;font-weight:700;font-size:12px;cursor:pointer;">
+                            Ver ficha completa
+                        </button>
+                    </div>
+                `);
+
+                leafletLayerGroup.addLayer(privacyCircle);
+                leafletLayerGroup.addLayer(zonePin);
+                bounds.push([item.lat, item.lng]);
+            });
+
+            if (bounds.length > 0) {
+                leafletMap.fitBounds(bounds, { padding: [45, 45], maxZoom: 13 });
+            }
+        }
+
+        function openProductModal(id) {
+            stopSpeaking();
+            activeProduct = products.find(p => p.id === id);
+            if (!activeProduct) return;
+
+            const isRental = activeProduct.mode === 'alquiler';
+            const compat = checkCompatibility(activeProduct);
+            
+            document.getElementById('modal-title').textContent = activeProduct.title;
+            document.getElementById('modal-description').textContent = activeProduct.description;
+            document.getElementById('modal-illustration').innerHTML = getVisualMedia(activeProduct, true);
+            document.getElementById('modal-location').textContent = `📍 Zona ${activeProduct.postalCode} (${activeProduct.city})`;
+            document.getElementById('modal-seller-name').textContent = activeProduct.seller;
+            document.getElementById('modal-seller-type').textContent = `${activeProduct.sellerType} • 4.9 ★`;
+            document.getElementById('modal-seller-avatar').textContent = activeProduct.seller.substring(0, 2).toUpperCase();
+            document.getElementById('modal-hygiene').textContent = activeProduct.hygiene;
+            document.getElementById('modal-battery').textContent = activeProduct.battery;
+
+            if (activeProduct.isHeavy) {
+                document.getElementById('shipping-option-title').textContent = '🚛 Transporte técnico adaptado con montaje (+45 €)';
+                document.getElementById('shipping-option-desc').textContent = 'Subida a domicilio y montaje realizado por ortopedia asociada.';
+            } else {
+                document.getElementById('shipping-option-title').textContent = '📦 Envío por paquetería estándar <30 kg (+15 €)';
+                document.getElementById('shipping-option-desc').textContent = 'Entrega puerta a puerta en 24-48h con seguimiento.';
+            }
+
+            const compatBanner = document.getElementById('modal-compat-banner');
+            compatBanner.textContent = compat.detail;
+            compatBanner.className = `p-3 rounded-xl text-xs sm:text-sm font-bold border ${
+                compat.ok ? 'bg-emerald-50 text-emerald-950 border-emerald-300' : 'bg-rose-50 text-rose-950 border-rose-300'
+            }`;
+
+            document.getElementById('modal-badges').innerHTML = `
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold ${isRental ? 'bg-amber-100 text-amber-950' : 'bg-emerald-100 text-emerald-950'}">
+                    ${isRental ? 'Alquiler por días' : 'Venta segunda mano'}
+                </span>
+                ${activeProduct.pickupToday ? `<span class="px-3 py-1 rounded-full text-xs font-extrabold bg-navy-900 text-amber-300">⚡ Recogida hoy</span>` : ''}
+            `;
+
+            const rentalCalc = document.getElementById('rental-calculator');
+            if (isRental) {
+                document.getElementById('modal-price').textContent = `${activeProduct.price} € / día`;
+                document.getElementById('modal-price-note').textContent = `Fianza reembolsable: ${activeProduct.deposit} €`;
+                rentalCalc.classList.remove('hidden');
+                document.getElementById('rental-days').value = 7;
+                document.getElementById('rental-deposit-inline').textContent = `${activeProduct.deposit} €`;
+            } else {
+                document.getElementById('modal-price').textContent = `${activeProduct.price} €`;
+                document.getElementById('modal-price-note').textContent = 'Precio del equipo';
+                rentalCalc.classList.add('hidden');
+            }
+
+            const specsContainer = document.getElementById('modal-specs');
+            specsContainer.innerHTML = Object.entries(activeProduct.specs).map(([key, val]) => `
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                    <dt class="text-[11px] font-semibold text-slate-500 hc-text-muted">${key}</dt>
+                    <dd class="text-xs sm:text-sm font-extrabold text-navy-900 mt-0.5">${val}</dd>
+                </div>
+            `).join('');
+
+            const pickupRadio = document.querySelector('input[name="delivery-method"][value="pickup"]');
+            if (pickupRadio) pickupRadio.checked = true;
+            document.getElementById('extra-orthopedic-check').checked = false;
+            updateCheckoutSummary();
+
+            const chatHistory = document.getElementById('chat-history');
+            chatHistory.innerHTML = '';
+            chatHistory.classList.add('hidden');
+
+            document.getElementById('product-modal').classList.remove('hidden');
+        }
+
+        function closeProductModal() {
+            stopSpeaking();
+            document.getElementById('product-modal').classList.add('hidden');
+            activeProduct = null;
+        }
+
+        function updateCheckoutSummary() {
+            if (!activeProduct) return;
+            const deliveryEl = document.querySelector('input[name="delivery-method"]:checked');
+            const deliveryMethod = deliveryEl ? deliveryEl.value : 'pickup';
+            const shippingCost = deliveryMethod === 'shipping' ? (activeProduct.isHeavy ? 45 : 15) : 0;
+            const orthoCheck = document.getElementById('extra-orthopedic-check').checked ? 35 : 0;
+            const breakdownEl = document.getElementById('checkout-breakdown');
+
+            if (activeProduct.mode === 'alquiler') {
+                const days = parseInt(document.getElementById('rental-days').value, 10);
+                const subtotal = days * activeProduct.price;
+                const protectionFee = Math.max(3, Math.round(subtotal * 0.08));
+                const grandTotal = subtotal + activeProduct.deposit + shippingCost + orthoCheck + protectionFee;
+
+                document.getElementById('rental-days-display').textContent = `${days} días`;
+                breakdownEl.innerHTML = `
+                    <div class="flex justify-between"><span>Alquiler (${days} días × ${activeProduct.price} €):</span><span class="font-bold text-white">${subtotal} €</span></div>
+                    <div class="flex justify-between"><span>Fianza reembolsable (Escrow):</span><span class="font-bold text-white">${activeProduct.deposit} €</span></div>
+                    <div class="flex justify-between"><span>Entrega / Transporte:</span><span class="font-bold text-white">${shippingCost} €</span></div>
+                    ${orthoCheck > 0 ? `<div class="flex justify-between"><span>Revisión ortopédica certificada:</span><span class="font-bold text-white">${orthoCheck} €</span></div>` : ''}
+                    <div class="flex justify-between"><span>Garantía Pago Protegido:</span><span class="font-bold text-white">${protectionFee} €</span></div>
+                `;
+                document.getElementById('checkout-grand-total').textContent = `${grandTotal} €`;
+            } else {
+                const protectionFee = deliveryMethod === 'pickup' && orthoCheck === 0 ? 0 : Math.max(4, Math.round(activeProduct.price * 0.05));
+                const grandTotal = activeProduct.price + shippingCost + orthoCheck + protectionFee;
+
+                breakdownEl.innerHTML = `
+                    <div class="flex justify-between"><span>Precio del artículo:</span><span class="font-bold text-white">${activeProduct.price} €</span></div>
+                    <div class="flex justify-between"><span>${activeProduct.isHeavy ? 'Transporte técnico' : 'Envío paquetería'}:</span><span class="font-bold text-white">${shippingCost} €</span></div>
+                    ${orthoCheck > 0 ? `<div class="flex justify-between"><span>Revisión ortopédica certificada:</span><span class="font-bold text-white">${orthoCheck} €</span></div>` : ''}
+                    <div class="flex justify-between"><span>Garantía Pago Protegido:</span><span class="font-bold text-white">${protectionFee} €</span></div>
+                `;
+                document.getElementById('checkout-grand-total').textContent = `${grandTotal} €`;
+            }
+        }
+
+        function confirmProtectedBooking() {
+            if (!activeProduct) return;
+            const totalText = document.getElementById('checkout-grand-total').textContent;
+            const history = document.getElementById('chat-history');
+            history.classList.remove('hidden');
+            history.innerHTML += `
+                <div class="bg-emerald-50 border border-emerald-400 text-emerald-950 p-3 rounded-xl font-semibold">
+                    🛡️ <strong>Reserva con Pago Protegido iniciada (${totalText})</strong><br>
+                    El importe queda retenido hasta que recibas y verifiques el equipo. El vendedor ha sido notificado para coordinar la entrega.
+                </div>
+            `;
+            history.scrollTop = history.scrollHeight;
+            showToast('Reserva protegida registrada');
+        }
+
+        function toggleSpeakProduct() {
+            if (!activeProduct || !('speechSynthesis' in window)) {
+                showToast('Tu navegador no soporta lectura por voz');
+                return;
+            }
+            if (window.speechSynthesis.speaking) {
+                stopSpeaking();
+                return;
+            }
+            const priceText = activeProduct.mode === 'alquiler' 
+                ? `en alquiler por ${activeProduct.price} euros al día`
+                : `en venta por ${activeProduct.price} euros`;
+
+            const textToRead = `${activeProduct.title}. Disponible en ${activeProduct.city}, ${priceText}. Ancho total de ${activeProduct.widthCm} centímetros y carga máxima de ${activeProduct.maxKg} kilogramos. ${activeProduct.description}`;
+            const utterance = new SpeechSynthesisUtterance(textToRead);
+            utterance.lang = 'es-ES';
+            utterance.rate = 0.98;
+            utterance.onend = () => { document.getElementById('tts-label').textContent = 'Escuchar ficha'; };
+            document.getElementById('tts-label').textContent = '⏹ Detener';
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function stopSpeaking() {
+            if ('speechSynthesis' in window && window.speechSynthesis.speaking) {
+                window.speechSynthesis.cancel();
+            }
+            const label = document.getElementById('tts-label');
+            if (label) label.textContent = 'Escuchar ficha';
+        }
+
+        function openPublishModal() {
+            sellerPickedCoords = null;
+            document.getElementById('seller-gps-status').textContent = 'Por seguridad, solo mostraremos un círculo aproximado de 600 m en el mapa.';
+            document.getElementById('publish-modal').classList.remove('hidden');
+        }
+
+        function closePublishModal() {
+            document.getElementById('publish-modal').classList.add('hidden');
+        }
+
+        function updatePubPriceLabel() {
+            const mode = document.getElementById('pub-mode').value;
+            document.getElementById('pub-price-label').textContent = mode === 'alquiler' ? 'Precio alquiler (€/día) *' : 'Precio venta (€) *';
+        }
+
+        async function handlePublishSubmit(e) {
+            e.preventDefault();
+            const submitBtn = document.getElementById('publish-submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Publicando...';
+
+            const mode = document.getElementById('pub-mode').value;
+            const category = document.getElementById('pub-category').value;
+            const subcategory = category === 'Bicicletas y Handbikes' ? document.getElementById('pub-subcategory').value : null;
+            const title = document.getElementById('pub-title').value.trim();
+            const price = parseInt(document.getElementById('pub-price').value, 10);
+            const city = document.getElementById('pub-city').value.trim();
+            const cp = document.getElementById('pub-cp').value.trim();
+            const isHeavy = document.getElementById('pub-weight-type').value === 'heavy';
+            const widthCm = parseInt(document.getElementById('pub-width-cm').value, 10);
+            const maxKg = parseInt(document.getElementById('pub-max-kg').value, 10);
+            const situation = document.getElementById('pub-situation').value;
+            const pickupToday = document.getElementById('pub-pickup-today').checked;
+            const description = document.getElementById('pub-desc').value.trim();
+
+            const coords = sellerPickedCoords || await geocodeZone(city, cp);
+
+            const newProduct = {
+                id: Date.now(),
+                title,
+                category,
+                subcategory,
+                situation,
+                mode,
+                price,
+                deposit: mode === 'alquiler' ? 80 : 0,
+                isHeavy,
+                widthCm,
+                maxKg,
+                city,
+                postalCode: `${cp} ${city}`,
+                lat: coords.lat,
+                lng: coords.lng,
+                pickupToday,
+                condition: "Verificado",
+                imageUrl: uploadedPhotoDataUrl || null,
+                seller: "Usuario MobiMarket",
+                sellerType: "Particular verificado",
+                verified: true,
+                hygiene: "Verificación higiénica declarada",
+                battery: "Comprobado por el vendedor",
+                specs: {
+                    "Ancho total": `${widthCm} cm`,
+                    "Carga máxima": `${maxKg} kg`,
+                    "Envío": isHeavy ? "Transporte técnico (45€)" : "Paquetería (15€)",
+                    "Zona": `${cp} ${city}`
+                },
+                description
+            };
+
             if (USE_SUPABASE && supabaseClient) {
                 const { error } = await supabaseClient.from('productos').insert([{
                     title: newProduct.title,
@@ -1058,5 +1950,32 @@
             }
 
             submitBtn.disabled = false;
-// ... existing code ... -->
+            submitBtn.textContent = 'Publicar anuncio';
+            clearUploadedPhoto();
+            closePublishModal();
+            document.getElementById('publish-form').reset();
+            togglePubBikeSubcat();
+            updatePubPriceLabel();
+            applyFilters();
+            showToast('¡Anuncio publicado en la zona ' + cp + ' ' + city + '!');
+        }
+
+        let toastTimeout;
+        function showToast(message) {
+            const banner = document.getElementById('toast-banner');
+            document.getElementById('toast-text').textContent = message;
+            banner.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => { banner.classList.add('hidden'); }, 3500);
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeProductModal();
+                closePublishModal();
+                toggleMobileFilters(false);
+            }
+        });
+    </script>
+</body>
 </html>
