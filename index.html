@@ -938,14 +938,6 @@
                         <span>💰 Tú recibes limpios: <strong id="pub-net-preview">0 €</strong></span>
                         <span>🏷️ Precio público al comprador: <strong id="pub-buyer-preview" class="text-emerald-800">0 €</strong> (incl. Pago Protegido)</span>
                     </div>
-                        <div>
-                            <label for="pub-weight-type" class="block text-xs font-extrabold text-navy-900 uppercase mb-1">Tipo de envío *</label>
-                            <select id="pub-weight-type" class="w-full p-2.5 rounded-xl border-2 border-slate-300 font-medium text-sm min-h-[46px]">
-                                <option value="light">Ligero (&lt;30 kg, paquetería 15€)</option>
-                                <option value="heavy">Voluminoso (&gt;30 kg, montaje 45€)</option>
-                            </select>
-                        </div>
-                    </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 bg-slate-50 hc-bg-muted p-3.5 rounded-2xl border border-slate-200">
                         <div>
@@ -976,12 +968,12 @@
                             class="w-full p-2.5 rounded-xl border-2 border-slate-300 font-medium text-sm"></textarea>
                     </div>
 
-                    <div class="flex items-center justify-between pt-2">
+                    <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
                         <label class="inline-flex items-center gap-2 text-xs font-bold text-navy-900 cursor-pointer">
                             <input type="checkbox" id="pub-pickup-today" checked class="w-4 h-4 text-emerald-600 rounded">
                             <span>⚡ Recogida hoy mismo</span>
                         </label>
-                        <div class="flex items-center gap-2">
+                        <div class="flex items-center gap-2 ml-auto">
                             <button type="button" onclick="closePublishModal()" class="hc-btn-secondary px-4 py-2.5 rounded-xl border-2 border-slate-300 font-bold text-slate-700 hover:bg-slate-100 text-sm cursor-pointer min-h-[46px]">
                                 Cancelar
                             </button>
@@ -2119,10 +2111,6 @@
                 modal.classList.add('hidden');
                 modal.style.display = 'none';
             }
-        }
-
-        function closePublishModal() {
-            document.getElementById('publish-modal').classList.add('hidden');
         }
 
         function updatePubPriceLabel() {
